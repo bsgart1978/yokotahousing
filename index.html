@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5MTF0L6FKZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5MTF0L6FKZ');
+    </script>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5MTF0L6FKZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5MTF0L6FKZ');
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_180.png">
+    <title>Yokota Housing Support | Off-Base Housing for Military Families</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.45) 0%, rgba(0,30,80,0.60) 100%); }
+        .step-line::after {
+            content: '';
+            position: absolute;
+            top: 28px;
+            left: calc(50% + 28px);
+            width: calc(100% - 56px);
+            height: 2px;
+            background: #bfdbfe;
+        }
+        @media (max-width: 768px) { .step-line::after { display: none; } }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-blue-900 text-white p-4 shadow-md fixed w-full z-50 top-0">
+        <div class="container mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-lg font-bold tracking-wider leading-tight">Yokota Housing Support</h1>
+            </div>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#why-us" class="hover:text-blue-300 transition text-sm">Why Us</a>
+                <a href="#process" class="hover:text-blue-300 transition text-sm">Process</a>
+                <a href="#faq" class="hover:text-blue-300 transition text-sm">FAQ</a>
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-600 px-5 py-2 rounded-full font-semibold transition text-sm shadow">Contact Us</a>
+            </div>
+            <button class="md:hidden text-white focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden mt-3 pb-2 border-t border-blue-700 pt-3 space-y-2">
+            <a href="#why-us" class="block px-2 py-1 hover:text-blue-300">Why Us</a>
+            <a href="#process" class="block px-2 py-1 hover:text-blue-300">Process</a>
+            <a href="#faq" class="block px-2 py-1 hover:text-blue-300">FAQ</a>
+            <a href="#contact" class="block px-2 py-1 text-orange-400 font-semibold">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-cover bg-center min-h-screen flex items-center justify-center" style="background-image: url('hero.jpg'); margin-top: 64px;">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 text-center text-white px-6 max-w-4xl mx-auto py-20">
+            <div class="inline-block bg-orange-500 text-white text-xs font-bold px-4 py-1 rounded-full mb-6 tracking-widest uppercase">English Support · Military Families Welcome</div>
+            <h2 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Find Your Perfect<br>Off-Base Home<br>Near Yokota AB</h2>
+            <p class="text-lg md:text-xl mb-4 text-blue-100 max-w-2xl mx-auto">100% English support for a smooth transition to life near Yokota AB.</p>
+            <p class="text-sm text-blue-200 mb-10">Serving Fussa, Hamura, Akishima &amp; surrounding areas</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-full text-lg font-bold transition shadow-lg inline-block">Request Property List</a>
+                <a href="#contact" class="border-2 border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 rounded-full text-lg font-bold transition inline-block">Free Consultation</a>
+            </div>
+            <div class="mt-12 flex flex-wrap justify-center gap-6 text-blue-200 text-sm">
+                <span><i class="fas fa-shield-alt mr-1 text-orange-400"></i> Trusted Support</span>
+                <span><i class="fas fa-language mr-1 text-orange-400"></i> 100% English</span>
+                <span><i class="fas fa-home mr-1 text-orange-400"></i> 10+ Years Experience</span>
+                <span><i class="fas fa-handshake mr-1 text-orange-400"></i> Local Partner</span>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl opacity-60"></i>
+        </div>
+    </header>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-14 fade-in">
+                <p class="text-orange-500 font-semibold uppercase tracking-widest text-sm mb-2">Why Choose Us</p>
+                <h3 class="text-3xl md:text-4xl font-bold text-blue-900">We Speak Your Language —<br>In Every Way</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 bg-blue-50 rounded-2xl border border-blue-100 fade-in text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-5">
+                        <i class="fas fa-shield-alt text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-blue-900">Lease Support</h4>
+                    <p class="text-gray-600 leading-relaxed">We help you navigate Japanese lease agreements with full English explanation and support every step of the way.</p>
+                </div>
+                <div class="p-8 bg-orange-50 rounded-2xl border border-orange-100 fade-in text-center">
+                    <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-5">
+                        <i class="fas fa-comments text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-blue-900">100% English Support</h4>
+                    <p class="text-gray-600 leading-relaxed">From the first viewing to signing your contract, our dedicated bilingual team is with you every step of the way — no confusion, no stress.</p>
+                </div>
+                <div class="p-8 bg-blue-50 rounded-2xl border border-blue-100 fade-in text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-5">
+                        <i class="fas fa-map-marker-alt text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-blue-900">Deep Local Roots</h4>
+                    <p class="text-gray-600 leading-relaxed">With deep local connections in Fussa and Hamura, we provide access to housing options and lifestyle support that you won't find anywhere else.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Coming Soon Section -->
+    <section id="properties" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-14 fade-in">
+                <p class="text-orange-500 font-semibold uppercase tracking-widest text-sm mb-2">Available Properties</p>
+                <h3 class="text-3xl md:text-4xl font-bold text-blue-900">Current Listings</h3>
+                <p class="text-gray-500 mt-3">All properties are MHO inspection ready and within commuting distance of Yokota AB</p>
+            </div>
+            <div class="max-w-2xl mx-auto fade-in">
+                <div class="bg-white rounded-2xl shadow-md p-12 text-center border-2 border-dashed border-blue-200">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-home text-3xl text-blue-600"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-blue-900 mb-4">Properties Available on Request</h4>
+                    <p class="text-gray-500 leading-relaxed mb-6">We maintain an up-to-date list of MHO-approved off-base properties in Fussa, Hamura, and Akishima. Contact us directly to receive current listings matched to your family size, budget, and move-in date.</p>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center text-sm text-gray-400 mb-8">
+                        <span><i class="fas fa-check-circle text-green-500 mr-1"></i>Fussa City</span>
+                        <span><i class="fas fa-check-circle text-green-500 mr-1"></i>Hamura City</span>
+                        <span><i class="fas fa-check-circle text-green-500 mr-1"></i>Akishima City</span>
+                        <span><i class="fas fa-check-circle text-green-500 mr-1"></i>Surrounding Areas</span>
+                    </div>
+                    <a href="#contact" class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold transition shadow-md">Request Current Property List</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-orange-500 font-semibold uppercase tracking-widest text-sm mb-2">How It Works</p>
+                <h3 class="text-3xl md:text-4xl font-bold text-blue-900">From First Contact to Move-In</h3>
+                <p class="text-gray-500 mt-3 max-w-xl mx-auto">Our streamlined 5-step process is designed for busy military families. We handle the complexity so you don't have to.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="text-center fade-in relative step-line">
+                    <div class="w-14 h-14 bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">1</div>
+                    <h4 class="font-bold text-blue-900 mb-2">Contact Us</h4>
+                    <p class="text-gray-500 text-sm">Fill out our form or email us with your needs, budget, and PCS date.</p>
+                </div>
+                <div class="text-center fade-in relative step-line">
+                    <div class="w-14 h-14 bg-blue-700 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">2</div>
+                    <h4 class="font-bold text-blue-900 mb-2">Consultation</h4>
+                    <p class="text-gray-500 text-sm">We discuss your family size, school preferences, commute, and pet policy needs.</p>
+                </div>
+                <div class="text-center fade-in relative step-line">
+                    <div class="w-14 h-14 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">3</div>
+                    <h4 class="font-bold text-blue-900 mb-2">Property Tour</h4>
+                    <p class="text-gray-500 text-sm">We arrange viewings — virtual or in-person — for your shortlisted homes.</p>
+                </div>
+                <div class="text-center fade-in relative step-line">
+                    <div class="w-14 h-14 bg-blue-700 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">4</div>
+                    <h4 class="font-bold text-blue-900 mb-2">Paperwork Support</h4>
+                    <p class="text-gray-500 text-sm">We handle all paperwork and coordination in both English and Japanese on your behalf.</p>
+                </div>
+                <div class="text-center fade-in">
+                    <div class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">5</div>
+                    <h4 class="font-bold text-blue-900 mb-2">Move In!</h4>
+                    <p class="text-gray-500 text-sm">Complete your contract with our local partner and get your keys. Welcome home!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <div class="text-center mb-14 fade-in">
+                <p class="text-orange-500 font-semibold uppercase tracking-widest text-sm mb-2">FAQ</p>
+                <h3 class="text-3xl font-bold text-blue-900">Common Questions</h3>
+            </div>
+            <div class="space-y-4 fade-in">
+                <details class="bg-white rounded-xl border border-gray-200 p-5 group">
+                    <summary class="font-semibold text-blue-900 cursor-pointer flex justify-between items-center">
+                        Do I need to speak Japanese to rent off base?
+                        <i class="fas fa-chevron-down text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm leading-relaxed">Not at all. We handle all communication with landlords in Japanese on your behalf. All contracts and documents are explained to you in English.</p>
+                </details>
+                <details class="bg-white rounded-xl border border-gray-200 p-5 group">
+                    <summary class="font-semibold text-blue-900 cursor-pointer flex justify-between items-center">
+                        What should I know about Japanese lease agreements?
+                        <i class="fas fa-chevron-down text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm leading-relaxed">Japanese lease agreements can be complex. We provide full English explanations of all terms and conditions, and help ensure your contract suits your situation including early termination needs.</p>
+                </details>
+                <details class="bg-white rounded-xl border border-gray-200 p-5 group">
+                    <summary class="font-semibold text-blue-900 cursor-pointer flex justify-between items-center">
+                        How long does it take from inquiry to finding a home?
+                        <i class="fas fa-chevron-down text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm leading-relaxed">Typically 2–4 weeks depending on MHO scheduling. We recommend starting your search at least 30 days before your arrival date.</p>
+                </details>
+                <details class="bg-white rounded-xl border border-gray-200 p-5 group">
+                    <summary class="font-semibold text-blue-900 cursor-pointer flex justify-between items-center">
+                        Are pets allowed in these properties?
+                        <i class="fas fa-chevron-down text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm leading-relaxed">Some properties are pet-friendly. Let us know your pet type and size when you contact us and we'll filter listings accordingly.</p>
+                </details>
+                <details class="bg-white rounded-xl border border-gray-200 p-5 group">
+                    <summary class="font-semibold text-blue-900 cursor-pointer flex justify-between items-center">
+                        Is there a fee for using your service?
+                        <i class="fas fa-chevron-down text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-600 mt-3 text-sm leading-relaxed">A standard real estate agency fee (仲介手数料) of one month's rent applies upon contract signing. This is paid once — no hidden charges.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <div class="text-center mb-12 fade-in">
+                <p class="text-orange-400 font-semibold uppercase tracking-widest text-sm mb-2">Get In Touch</p>
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">Ready to Find Your Home?</h3>
+                <p class="text-blue-200">Send us a message and our English-speaking team will get back to you within 24 hours.</p>
+            </div>
+            <form class="bg-white rounded-2xl p-8 text-gray-800 shadow-2xl fade-in" action="https://formspree.io/f/mgogdzbz" method="POST">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Full Name *</label>
+                        <input type="text" name="name" required placeholder="e.g. John Smith" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Email Address *</label>
+                        <input type="email" name="email" required placeholder="your@email.mil" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Expected Arrival Date</label>
+                        <input type="date" name="arrival_date" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Monthly Budget (¥)</label>
+                        <select name="budget" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+                            <option value="">Select a range</option>
+                            <option>Under ¥150,000</option>
+                            <option>¥150,000 – ¥200,000</option>
+                            <option>¥200,000 – ¥250,000</option>
+                            <option>¥250,000 – ¥300,000</option>
+                            <option>Over ¥300,000</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-5">
+                    <label class="block text-sm font-semibold text-gray-700 mb-1">Family Size &amp; Special Requirements</label>
+                    <textarea rows="3" name="requirements" placeholder="e.g. Family of 4, 1 dog, need 3 bedrooms, prefer Fussa area..." class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 rounded-full transition text-lg shadow-md">
+                    <i class="fas fa-paper-plane mr-2"></i>Send My Request
+                </button>
+                <p class="text-center text-gray-400 text-xs mt-4">We'll respond within 24 hours · All inquiries are confidential</p>
+            </form>
+            <div class="mt-10 text-center text-blue-200 text-sm fade-in">
+                <p class="mb-2">Prefer to reach us directly?</p>
+                <a href="mailto:info@yokotahousing.org" class="text-orange-400 hover:text-orange-300 font-semibold"><i class="fas fa-envelope mr-1"></i>info@yokotahousing.org</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-white text-2xl font-bold mb-2">Yokota Housing Support</h2>
+            <p class="mb-1 text-sm">Professional English Support for U.S. Military Personnel &amp; Families</p>
+            <div class="flex justify-center gap-6 mt-4 mb-6 text-sm">
+                <a href="#why-us" class="hover:text-white transition">Why Us</a>
+                <a href="#process" class="hover:text-white transition">Process</a>
+                <a href="#faq" class="hover:text-white transition">FAQ</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+            <div class="border-t border-gray-700 mt-4 pt-6 text-xs text-gray-500">
+                <p class="mt-3">&copy; 2025 Yokota Housing Support. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
